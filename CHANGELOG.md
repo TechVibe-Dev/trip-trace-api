@@ -7,6 +7,19 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.14.0] - 08 Dec 2026
+
+### Changed
+
+- Bump email-validator from 2.3.0 to 2.4.0. ([#94](https://github.com/TechVibe-Dev/trip-trace-api/pull/94))
+- Bump sqlalchemy from 2.1.6 to 2.1.10. ([#95](https://github.com/TechVibe-Dev/trip-trace-api/pull/95))
+- Bump httpx from 0.28.1 to 0.29.0. ([#96](https://github.com/TechVibe-Dev/trip-trace-api/pull/96))
+- Bump fastapi from 0.162.0 to 0.165.2. ([#97](https://github.com/TechVibe-Dev/trip-trace-api/pull/97))
+- Bump python-multipart from 0.0.32 to 0.0.34. ([#98](https://github.com/TechVibe-Dev/trip-trace-api/pull/98))
+- Bump pydantic from 2.14.2 to 2.14.4. ([#99](https://github.com/TechVibe-Dev/trip-trace-api/pull/99))
+- Bump uvicorn from 0.54.0 to 0.55.0. ([#100](https://github.com/TechVibe-Dev/trip-trace-api/pull/100))
+- Bump pydantic-settings from 2.16.2 to 2.16.3. ([#101](https://github.com/TechVibe-Dev/trip-trace-api/pull/101))
+
 ## [0.13.0] - 06 Nov 2026
 
 ### Added
