@@ -1,5 +1,5 @@
 psycopg2-binary==2.9.13
-fastapi==0.165.2
+fastapi==0.170.3
 uvicorn[standard]==0.55.0
 SQLAlchemy==2.1.10
 alembic==1.20.1
